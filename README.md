@@ -36,7 +36,7 @@ Our team will contact customers to discuss their event requirements and arrangem
 - HTML5
 - CSS3
 - JavaScript
-- 
+ 
 ## 📁 Project Files 
 - index.html
 - style.css
