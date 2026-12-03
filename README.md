@@ -51,3 +51,8 @@ To make event planning easy and provide customers with a simple way to request e
 - Online Payments
 - Booking Confirmation
 - Customer Reviews 
+
+## 🧑🏻‍💻 Developed By 
+- This project is collaborative effort by:
+- Nazia Hina - 2k26/CSM/147
+- Mehak - 2k26/CSM/64
